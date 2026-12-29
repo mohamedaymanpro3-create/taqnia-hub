@@ -1,5 +1,43 @@
 [
   {
+    "id": "videopress-pro",
+    "name": "VideoPress Pro — أداة ضغط الفيديوهات",
+    "monogram": "ض",
+    "image": "/images/videopress-cover.jpg",
+    "category": "tool",
+    "categoryLabel": "أداة ضغط فيديو",
+    "version": "v1.0.0",
+    "platform": "Windows x64 & Android arm64",
+    "summary": "أداة احترافية لضغط الفيديوهات وتقليل حجمها بشكل هائل مع الحفاظ على أعلى جودة صورة وصوت للرفع والنشر السريع.",
+    "description": "VideoPress Pro هي أداة مجانية وسريعة لضغط ملفات الفيديو الكبيرة وتجهيزها للنشر على الويب ومنصات التواصل مع الحفاظ على نقاء الصورة وتوفير مساحة التخزين، متوفرة بنسخة تثبيت لويندوز ونسخة أندرويد.",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1ME4PbEgbKrfh54iAQTJgyEmKrlQiNUbK",
+    "hostLabel": "Google Drive",
+    "fileSize": "44.0 MB / 67.2 MB",
+    "sha256": "075b036675b9509439d6cf092a8e8395cfce7e32bae152218beab7fc88bdc049",
+    "updatedAt": "2026-12-29",
+    "featured": true,
+    "verified": true,
+    "downloads": [
+      {
+        "label": "نسخة ويندوز الرسمية (Setup x64 EXE)",
+        "fileName": "VideoPress_Pro_Setup_v1.0.0_x64.exe",
+        "fileSize": "44.0 MB",
+        "url": "https://drive.google.com/uc?export=download&id=1ME4PbEgbKrfh54iAQTJgyEmKrlQiNUbK",
+        "sha256": "075b036675b9509439d6cf092a8e8395cfce7e32bae152218beab7fc88bdc049"
+      },
+      {
+        "label": "نسخة الأندرويد (Android arm64 APK)",
+        "fileName": "VideoPress_Pro_Android_arm64_v1.0.0.apk",
+        "fileSize": "67.2 MB",
+        "url": "https://drive.google.com/uc?export=download&id=1cYkHyEIdy9nTr2R9NO3AwFaYd2UM7Rxj",
+        "sha256": "a6ae2251593021d66dda4ad8e292fd690f6dd3809e1ad52352d0c0c86a264b35"
+      }
+    ],
+    "changelog": [
+      "v1.0.0 — إطلاق أداة ضغط الفيديوهات VideoPress Pro لنظامي Windows x64 و Android arm64."
+    ]
+  },
+  {
     "id": "reels-studio-windows",
     "name": "استوديو ريلز محمد أيمن — كابشن ومونتاج (Windows)",
     "monogram": "ر",
@@ -138,6 +176,37 @@
       "v2.6.1 — حفظ دائم للكتب والمفضلات والجلسات والتسجيلات.",
       "v2.6.0 — مفضلات، 6 وضعيات قراءة مريحة، وشريط تكبير سفلي سلس.",
       "v2.5.0 — ماسح ضوئي، ذكاء اصطناعي تلقائي، وربط ملفات بدون استنساخ."
+    ]
+  },
+  {
+    "id": "mizan-android",
+    "name": "مِيزان (Mizan) — تطبيق أندرويد",
+    "monogram": "م",
+    "image": "/images/mizan-cover.jpg",
+    "category": "apk",
+    "categoryLabel": "تطبيق أندرويد",
+    "version": "v1.2.0",
+    "platform": "Android 9.0+",
+    "summary": "تطبيق مِيزان بواجهة عربية عصرية لمتابعة وتنظيم مهامك وتوازنك اليومي بسهولة تامة على أندرويد.",
+    "description": "النسخة الرسمية v1.2 من تطبيق مِيزان (Mizan) لأجهزة أندرويد بتجربة استخدام سلسة وواجهة عربية متكاملة.",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Dp5_FUkn7astBUqpIPZ_RpyMLzgeHPUA",
+    "hostLabel": "Google Drive",
+    "fileSize": "2.7 MB",
+    "sha256": "decd8e7810e0809ed31ab36f6b2e554bd07b1dec827c987e991386f99d16399a",
+    "updatedAt": "2026-12-29",
+    "featured": false,
+    "verified": true,
+    "downloads": [
+      {
+        "label": "ملف التثبيت المباشر للأندرويد (Mizan v1.2 APK)",
+        "fileName": "Mizan-v1.2.apk",
+        "fileSize": "2.7 MB",
+        "url": "https://drive.google.com/uc?export=download&id=1Dp5_FUkn7astBUqpIPZ_RpyMLzgeHPUA",
+        "sha256": "decd8e7810e0809ed31ab36f6b2e554bd07b1dec827c987e991386f99d16399a"
+      }
+    ],
+    "changelog": [
+      "v1.2.0 — تحديث رئيسي للواجهة وتحسين الأداء العام على أندرويد."
     ]
   }
 ]
