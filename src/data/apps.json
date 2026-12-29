@@ -1,90 +1,143 @@
 [
   {
-    "id": "taqnia-notes-apk",
-    "name": "مفكرة تقنية المشفّرة",
-    "monogram": "م",
-    "category": "apk",
-    "categoryLabel": "تطبيق أندرويد",
-    "version": "v2.4.0",
-    "platform": "Android 10+",
-    "summary": "تطبيق ملاحظات محلي سريع يدعم التشفير الكامل AES-256 والنسخ الاحتياطي السحابي بدون إعلانات.",
-    "description": "مفكرة تقنية هي أداة خفيفة ومفتوحة لتدوين الملاحظات التقنية والأفكار اليومية على أندرويد مع تشفير محلي للبيانات، ودعم كامل للغة العربية (RTL) والوضع الداكن، وإمكانية التصدير بصيغة Markdown.",
-    "downloadUrl": "https://github.com/mohamedaymanpro3-create/taqnia-hub/releases",
-    "hostLabel": "GitHub Releases",
-    "fileSize": "14.2 MB",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "updatedAt": "2026-12-28",
-    "featured": true,
-    "verified": true,
-    "changelog": [
-      "v2.4.0 — تحسين سرعة البحث المحلي ودعم التصدير إلى PDF.",
-      "v2.3.1 — إصلاح مشكلة مزامنة الخطوط العربية على أندرويد 15.",
-      "v2.3.0 — إضافة قفل البصمة وتشفير الملاحظات الحساسة."
-    ]
-  },
-  {
-    "id": "taqnia-optimizer-win",
-    "name": "محسّن النظام السريع",
-    "monogram": "س",
+    "id": "reels-studio-windows",
+    "name": "استوديو ريلز محمد أيمن — كابشن ومونتاج (Windows)",
+    "monogram": "ر",
+    "image": "/images/reels-studio-cover.jpg",
     "category": "desktop",
     "categoryLabel": "برنامج سطح المكتب",
-    "version": "v1.8.2",
+    "version": "v2.2.0",
     "platform": "Windows 10 / 11 (x64)",
-    "summary": "أداة خفيفة لتنظيف الملفات المؤقتة ومراقبة استهلاك الذاكرة والمعالج بواجهة عربية احترافية.",
-    "description": "برنامج محمول (Portable) لا يحتاج إلى تثبيت معقد، يساعد المطورين والمستخدمين على تحرير المساحة، إدارة تطبيقات بدء التشغيل، وفحص سرعة القرص الصلب بأمان تام.",
-    "downloadUrl": "https://github.com/mohamedaymanpro3-create/taqnia-hub/releases",
+    "summary": "أداة متكاملة لمونتاج الريلز التعليمية العربية (9:16) مع كابشن عربي متزامن، قص السكتات تلقائياً، وعزل الخلفية محلياً 100%.",
+    "description": "استوديو ريلز محمد أيمن هو برنامج مجاني ومحلي بالكامل لصناعة الريلز التعليمية والاحترافية: قص السكتات والتكرارات بضغطة واحدة، توليد كابشن عربي متزامن مع الصوت، عزل الخلفية بدون كروما، إضافة انتقالات ومؤثرات صوتية، وتصدير عالي الجودة دون الحاجة لاشتراكات مدفوعة.",
+    "downloadUrl": "https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe",
     "hostLabel": "GitHub Releases",
-    "fileSize": "22.8 MB",
-    "sha256": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
-    "updatedAt": "2026-12-24",
+    "fileSize": "79.6 MB",
+    "sha256": "efbeb6e7706e68601e83a0edd0617df3632b05ce69dfd36c1fb5c61fbe3c84b7",
+    "updatedAt": "2026-12-29",
     "featured": true,
     "verified": true,
+    "downloads": [
+      {
+        "label": "نسخة التثبيت الرسمية (Setup EXE)",
+        "fileName": "Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe",
+        "fileSize": "79.6 MB",
+        "url": "https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe",
+        "sha256": "efbeb6e7706e68601e83a0edd0617df3632b05ce69dfd36c1fb5c61fbe3c84b7"
+      },
+      {
+        "label": "النسخة المحمولة بدون تثبيت (Portable EXE)",
+        "fileName": "Mohamed-Ayman-Reels-Studio-Portable-2.2.0.exe",
+        "fileSize": "79.4 MB",
+        "url": "https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/Mohamed-Ayman-Reels-Studio-Portable-2.2.0.exe",
+        "sha256": "8f75cb178d18536a1ed1c8bea148d54757a1c2a0e8cca2b1ff1e0ad515fe7bad"
+      }
+    ],
     "changelog": [
-      "v1.8.2 — دعم ويدجت مراقبة الشبكة في شريط المهام.",
-      "v1.8.0 — تقليل استهلاك الذاكرة بنسبة 40% وتحسين التوافق مع Windows 11."
+      "v2.2.0 — إصدار متكامل يضم نسخة التثبيت والنسخة المحمولة مع تحسين محرك الكابشن العربي وتصدير الريلز 9:16."
     ]
   },
   {
-    "id": "taqnia-json-studio",
-    "name": "استوديو تقنية للبيانات (Web)",
+    "id": "reels-studio-android",
+    "name": "استوديو ريلز محمد أيمن — كابشن ومونتاج (Android)",
+    "monogram": "أ",
+    "image": "/images/reels-studio-cover.jpg",
+    "category": "apk",
+    "categoryLabel": "تطبيق أندرويد",
+    "version": "v2.2.0",
+    "platform": "Android 9.0+",
+    "summary": "نسخة الأندرويد الخفيفة من استوديو ريلز محمد أيمن لتجهيز الريلز وإضافة الكابشن العربي مباشرة من هاتفك.",
+    "description": "ملف APK جاهز للتثبيت المباشر على هواتف أندرويد، يمنحك أدوات قص السكتات، كتابة وتنسيق الكابشن العربي، وتجهيز الفيديوهات العمودية (9:16) بسرعة وسهولة دون علامات مائية.",
+    "downloadUrl": "https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/mohamed-ayman-reels-studio.apk",
+    "hostLabel": "GitHub Releases",
+    "fileSize": "1.1 MB",
+    "sha256": "55e09399f9d9b433383ca5712903060e6bb780c0d6225b2dcec5f0c836b7a19b",
+    "updatedAt": "2026-12-29",
+    "featured": true,
+    "verified": true,
+    "downloads": [
+      {
+        "label": "ملف التثبيت المباشر للأندرويد (APK)",
+        "fileName": "mohamed-ayman-reels-studio.apk",
+        "fileSize": "1.1 MB",
+        "url": "https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/mohamed-ayman-reels-studio.apk",
+        "sha256": "55e09399f9d9b433383ca5712903060e6bb780c0d6225b2dcec5f0c836b7a19b"
+      }
+    ],
+    "changelog": [
+      "v2.2.0 — حزمة APK خفيفة وموقعة للتثبيت المباشر على أجهزة أندرويد."
+    ]
+  },
+  {
+    "id": "reels-studio-web",
+    "name": "استوديو ريلز محمد أيمن — نسخة الويب المستقلة",
     "monogram": "و",
+    "image": "/images/reels-studio-cover.jpg",
     "category": "webapp",
     "categoryLabel": "تطبيق ويب مباشر",
-    "version": "v3.1.0",
-    "platform": "يعمل في المتصفح مباشرة",
-    "summary": "محرر ومحلل JSON و Markdown تفاعلي يعمل محلياً داخل المتصفح بدون إرسال بياناتك لأي خادم.",
-    "description": "تطبيق ويب متكامل لتنسيق ملفات JSON، تحويلها إلى CSV، وفحص الأخطاء البرمجية فورياً مع واجهة داكنة مريحة للعين ودعم كامل للعمل دون اتصال بالإنترنت.",
-    "downloadUrl": "https://taqnia-hub.vercel.app",
-    "hostLabel": "Cloudflare / Vercel",
-    "fileSize": "تطبيق ويب",
-    "sha256": "webapp-direct-ssl-verified",
-    "updatedAt": "2026-12-20",
+    "version": "v2.2.0",
+    "platform": "يعمل في المتصفح (ملف HTML واحد)",
+    "summary": "ملف HTML مستقل يعمل مباشرة داخل أي متصفح أوفلاين لتجهيز الريلز والكابشن دون تثبيت أي برنامج.",
+    "description": "نسخة مستقلة في ملف واحد (Standalone HTML) يمكن تشغيلها فوراً على أي نظام تشغيل (Windows / macOS / Linux) عبر المتصفح لمعالجة الريلز والكابشن محلياً على جهازك.",
+    "downloadUrl": "https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/reels-studio-standalone.html",
+    "hostLabel": "GitHub Releases",
+    "fileSize": "433.7 KB",
+    "sha256": "247415d3a3814c632ae7f49e9ce2d6e201541dc613126887e2b3376e944beae5",
+    "updatedAt": "2026-12-29",
     "featured": false,
     "verified": true,
+    "downloads": [
+      {
+        "label": "تحميل نسخة المتصفح المستقلة (HTML)",
+        "fileName": "reels-studio-standalone.html",
+        "fileSize": "433.7 KB",
+        "url": "https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/reels-studio-standalone.html",
+        "sha256": "247415d3a3814c632ae7f49e9ce2d6e201541dc613126887e2b3376e944beae5"
+      }
+    ],
     "changelog": [
-      "v3.1.0 — إضافة محول فوري من JSON إلى جداول Markdown.",
-      "v3.0.0 — إعادة بناء الواجهة بالكامل لدعم الاختصارات السريعة."
+      "v2.2.0 — نسخة ويب مستقلة مجمعة في ملف واحد للعمل الفوري دون تثبيت."
     ]
   },
   {
-    "id": "taqnia-cli-deploy",
-    "name": "حزمة سكريبتات النشر السريع",
-    "monogram": "ح",
-    "category": "tool",
-    "categoryLabel": "أداة مطورين",
-    "version": "v1.2.0",
-    "platform": "Linux / macOS / Windows",
-    "summary": "مجموعة أوامر وسكريبتات جاهزة لأتمتة رفع المشاريع إلى GitHub Releases و Vercel بضغطة واحدة.",
-    "description": "أداة سطر أوامر مخصصة للمطورين العرب لتجهيز ملفات الإصدارات وحساب بصمات التحقق SHA-256 تلقائياً قبل النشر على منصة تقنية.",
-    "downloadUrl": "https://github.com/mohamedaymanpro3-create/taqnia-hub/releases",
+    "id": "qirtas-pdf-windows",
+    "name": "قِرْطَاس PDF — قارئ ومحرر PDF العربي",
+    "monogram": "ق",
+    "image": "/images/qirtas-pdf-cover.jpg",
+    "category": "desktop",
+    "categoryLabel": "برنامج سطح المكتب",
+    "version": "v2.6.3",
+    "platform": "Windows 10 / 11 (x64)",
+    "summary": "تطبيق عربي مجاني لقراءة وكتابة وتحرير وتحويل ملفات PDF مع سبورة تفاعلية، ماسح ضوئي، وذكاء اصطناعي محلي.",
+    "description": "قِرْطَاس PDF هو رفيقك المتكامل للكتب والمستندات على ويندوز: يدعم الفتح المباشر من مستكشف الملفات، 6 وضعيات قراءة مريحة للعين، سبورة كاملة للشرح، مفضلات وحفظ دائم للجلسات والتسجيلات، وماسح ضوئي ذكي يعمل بدون إنترنت.",
+    "downloadUrl": "https://github.com/mohamedaymanpro3-create/qirtas-pdf/releases/download/v2.6.3-windows/Qirtas-PDF-Setup-2.6.3.exe",
     "hostLabel": "GitHub Releases",
-    "fileSize": "3.4 MB",
-    "sha256": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
-    "updatedAt": "2026-12-15",
-    "featured": false,
+    "fileSize": "160.2 MB",
+    "sha256": "bef94abe02970626b9ab3ec1432ec881efd0fe7fbf308a0f6e3f4489c4cbeada",
+    "updatedAt": "2026-12-29",
+    "featured": true,
     "verified": true,
+    "downloads": [
+      {
+        "label": "نسخة التثبيت الرسمية (Setup EXE)",
+        "fileName": "Qirtas-PDF-Setup-2.6.3.exe",
+        "fileSize": "160.2 MB",
+        "url": "https://github.com/mohamedaymanpro3-create/qirtas-pdf/releases/download/v2.6.3-windows/Qirtas-PDF-Setup-2.6.3.exe",
+        "sha256": "bef94abe02970626b9ab3ec1432ec881efd0fe7fbf308a0f6e3f4489c4cbeada"
+      },
+      {
+        "label": "النسخة المحمولة بدون تثبيت (Portable EXE)",
+        "fileName": "Qirtas-PDF-Portable-2.6.3.exe",
+        "fileSize": "133.0 MB",
+        "url": "https://github.com/mohamedaymanpro3-create/qirtas-pdf/releases/download/v2.6.3-windows/Qirtas-PDF-Portable-2.6.3.exe",
+        "sha256": "9fb5eb633cced8e7475d38170189264b4f46d6c828ad6a4ca4dce539ae886e04"
+      }
+    ],
     "changelog": [
-      "v1.2.0 — إضافة أمر تلقائي لحساب SHA-256 وتوليد ملف JSON."
+      "v2.6.3 — إصلاح فتح ملفات PDF مباشرة من مستكشف Windows.",
+      "v2.6.1 — حفظ دائم للكتب والمفضلات والجلسات والتسجيلات.",
+      "v2.6.0 — مفضلات، 6 وضعيات قراءة مريحة، وشريط تكبير سفلي سلس.",
+      "v2.5.0 — ماسح ضوئي، ذكاء اصطناعي تلقائي، وربط ملفات بدون استنساخ."
     ]
   }
 ]

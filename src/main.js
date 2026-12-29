@@ -133,9 +133,13 @@ function renderCatalog() {
     .map((app) => {
       const actionLabel = app.category === 'webapp' ? 'فتح التطبيق' : 'التفاصيل والتحميل';
       const monogram = escapeHtml(app.monogram || app.name.charAt(0) || 'ت');
+      const coverHtml = app.image
+        ? `<div class="app-cover-wrap"><img src="${escapeHtml(app.image)}" alt="صورة ${escapeHtml(app.name)}" class="app-cover" loading="lazy" /></div>`
+        : '';
       return `
         <article class="app-card" data-app-id="${escapeHtml(app.id)}">
           <div>
+            ${coverHtml}
             <div class="app-card-top">
               <div class="app-identity">
                 <div class="app-monogram" aria-hidden="true">${monogram}</div>
@@ -218,6 +222,37 @@ function openDetailsModal(appId) {
 
   const primaryCtaText = app.category === 'webapp' ? 'تشغيل تطبيق الويب الآن' : `تحميل الإصدار (${escapeHtml(app.version)})`;
 
+  const downloadsListHtml =
+    Array.isArray(app.downloads) && app.downloads.length
+      ? `
+      <div class="downloads-section">
+        <h2>الملفات الجاهزة للتحميل</h2>
+        <div class="downloads-list">
+          ${app.downloads
+            .map(
+              (dl) => `
+            <div class="download-item">
+              <div class="download-item-info">
+                <strong>${escapeHtml(dl.label)}</strong>
+                <span class="download-item-meta">${escapeHtml(dl.fileName)} • ${escapeHtml(dl.fileSize)}</span>
+              </div>
+              <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+                ${
+                  dl.sha256
+                    ? `<button type="button" class="btn btn-secondary btn-sm copy-sha-btn" data-sha="${escapeHtml(dl.sha256)}">SHA-256</button>`
+                    : ''
+                }
+                <a href="${escapeHtml(dl.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">تحميل</a>
+              </div>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+      </div>
+    `
+      : '';
+
   detailsBody.innerHTML = `
     <p class="details-lead">${escapeHtml(app.description || app.summary)}</p>
 
@@ -240,10 +275,12 @@ function openDetailsModal(appId) {
       </div>
     </div>
 
+    ${downloadsListHtml}
+
     ${
       app.sha256
         ? `
-      <div class="meta-box" style="margin-bottom: 1rem;">
+      <div class="meta-box" style="margin-top: 1rem;">
         <span class="meta-box-label">بصمة التحقق الأمني (SHA-256)</span>
         <div style="display:flex; align-items:center; justify-content:space-between; gap:0.75rem; flex-wrap:wrap;">
           <span class="meta-box-value mono-text">${escapeHtml(app.sha256)}</span>
