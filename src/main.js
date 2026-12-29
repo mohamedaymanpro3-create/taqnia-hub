@@ -622,7 +622,35 @@ clearSettingsBtn.addEventListener('click', () => {
   settingsFeedback.textContent = 'تم مسح الإعدادات المحلية.';
 });
 
+// Admin-only mode (?admin=1 or Ctrl+Shift+A)
+function initAdminMode() {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('admin') === '1') {
+    localStorage.setItem('taqnia_admin_mode', '1');
+  } else if (params.get('admin') === '0') {
+    localStorage.removeItem('taqnia_admin_mode');
+  }
+
+  const applyVisibility = () => {
+    const isAdmin = localStorage.getItem('taqnia_admin_mode') === '1';
+    if (openStudioBtn) openStudioBtn.hidden = !isAdmin;
+    if (heroPublishBtn) heroPublishBtn.hidden = !isAdmin;
+  };
+
+  applyVisibility();
+
+  document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === 'a') {
+      const next = localStorage.getItem('taqnia_admin_mode') === '1' ? '0' : '1';
+      if (next === '1') localStorage.setItem('taqnia_admin_mode', '1');
+      else localStorage.removeItem('taqnia_admin_mode');
+      applyVisibility();
+    }
+  });
+}
+
 // Initialize
+initAdminMode();
 setupDialogLightDismiss(detailsDialog);
 setupDialogLightDismiss(studioDialog);
 initFormAriaSync(publishForm);
