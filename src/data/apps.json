@@ -1,0 +1,90 @@
+[
+  {
+    "id": "taqnia-notes-apk",
+    "name": "مفكرة تقنية المشفّرة",
+    "monogram": "م",
+    "category": "apk",
+    "categoryLabel": "تطبيق أندرويد",
+    "version": "v2.4.0",
+    "platform": "Android 10+",
+    "summary": "تطبيق ملاحظات محلي سريع يدعم التشفير الكامل AES-256 والنسخ الاحتياطي السحابي بدون إعلانات.",
+    "description": "مفكرة تقنية هي أداة خفيفة ومفتوحة لتدوين الملاحظات التقنية والأفكار اليومية على أندرويد مع تشفير محلي للبيانات، ودعم كامل للغة العربية (RTL) والوضع الداكن، وإمكانية التصدير بصيغة Markdown.",
+    "downloadUrl": "https://github.com/mohamedaymanpro3-create/taqnia-hub/releases",
+    "hostLabel": "GitHub Releases",
+    "fileSize": "14.2 MB",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "updatedAt": "2026-12-28",
+    "featured": true,
+    "verified": true,
+    "changelog": [
+      "v2.4.0 — تحسين سرعة البحث المحلي ودعم التصدير إلى PDF.",
+      "v2.3.1 — إصلاح مشكلة مزامنة الخطوط العربية على أندرويد 15.",
+      "v2.3.0 — إضافة قفل البصمة وتشفير الملاحظات الحساسة."
+    ]
+  },
+  {
+    "id": "taqnia-optimizer-win",
+    "name": "محسّن النظام السريع",
+    "monogram": "س",
+    "category": "desktop",
+    "categoryLabel": "برنامج سطح المكتب",
+    "version": "v1.8.2",
+    "platform": "Windows 10 / 11 (x64)",
+    "summary": "أداة خفيفة لتنظيف الملفات المؤقتة ومراقبة استهلاك الذاكرة والمعالج بواجهة عربية احترافية.",
+    "description": "برنامج محمول (Portable) لا يحتاج إلى تثبيت معقد، يساعد المطورين والمستخدمين على تحرير المساحة، إدارة تطبيقات بدء التشغيل، وفحص سرعة القرص الصلب بأمان تام.",
+    "downloadUrl": "https://github.com/mohamedaymanpro3-create/taqnia-hub/releases",
+    "hostLabel": "GitHub Releases",
+    "fileSize": "22.8 MB",
+    "sha256": "8f434346648f6b96df89dda901c5176b10a6d83961dd3c1ac88b59b2dc327aa4",
+    "updatedAt": "2026-12-24",
+    "featured": true,
+    "verified": true,
+    "changelog": [
+      "v1.8.2 — دعم ويدجت مراقبة الشبكة في شريط المهام.",
+      "v1.8.0 — تقليل استهلاك الذاكرة بنسبة 40% وتحسين التوافق مع Windows 11."
+    ]
+  },
+  {
+    "id": "taqnia-json-studio",
+    "name": "استوديو تقنية للبيانات (Web)",
+    "monogram": "و",
+    "category": "webapp",
+    "categoryLabel": "تطبيق ويب مباشر",
+    "version": "v3.1.0",
+    "platform": "يعمل في المتصفح مباشرة",
+    "summary": "محرر ومحلل JSON و Markdown تفاعلي يعمل محلياً داخل المتصفح بدون إرسال بياناتك لأي خادم.",
+    "description": "تطبيق ويب متكامل لتنسيق ملفات JSON، تحويلها إلى CSV، وفحص الأخطاء البرمجية فورياً مع واجهة داكنة مريحة للعين ودعم كامل للعمل دون اتصال بالإنترنت.",
+    "downloadUrl": "https://taqnia-hub.vercel.app",
+    "hostLabel": "Cloudflare / Vercel",
+    "fileSize": "تطبيق ويب",
+    "sha256": "webapp-direct-ssl-verified",
+    "updatedAt": "2026-12-20",
+    "featured": false,
+    "verified": true,
+    "changelog": [
+      "v3.1.0 — إضافة محول فوري من JSON إلى جداول Markdown.",
+      "v3.0.0 — إعادة بناء الواجهة بالكامل لدعم الاختصارات السريعة."
+    ]
+  },
+  {
+    "id": "taqnia-cli-deploy",
+    "name": "حزمة سكريبتات النشر السريع",
+    "monogram": "ح",
+    "category": "tool",
+    "categoryLabel": "أداة مطورين",
+    "version": "v1.2.0",
+    "platform": "Linux / macOS / Windows",
+    "summary": "مجموعة أوامر وسكريبتات جاهزة لأتمتة رفع المشاريع إلى GitHub Releases و Vercel بضغطة واحدة.",
+    "description": "أداة سطر أوامر مخصصة للمطورين العرب لتجهيز ملفات الإصدارات وحساب بصمات التحقق SHA-256 تلقائياً قبل النشر على منصة تقنية.",
+    "downloadUrl": "https://github.com/mohamedaymanpro3-create/taqnia-hub/releases",
+    "hostLabel": "GitHub Releases",
+    "fileSize": "3.4 MB",
+    "sha256": "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "verified": true,
+    "changelog": [
+      "v1.2.0 — إضافة أمر تلقائي لحساب SHA-256 وتوليد ملف JSON."
+    ]
+  }
+]

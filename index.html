@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="منصة تقنية (Taqnia) — مركز سحابي موثوق لنشر وتحميل التطبيقات والأدوات التقنية وتطبيقات الويب مع تحديثات دورية وروابط مباشرة آمنة."
+    />
+    <title>تقنية | منصة التطبيقات والأدوات السحابية الموثوقة</title>
+    <link rel="icon" type="image/jpeg" href="/images/taqnia-emblem.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">تخطي إلى التطبيقات</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" id="brand-logo">
+          <img
+            src="/images/taqnia-emblem.jpg"
+            alt="شعار منصة تقنية"
+            width="40"
+            height="40"
+            class="brand-mark"
+          />
+          <div class="brand-text">
+            <span class="brand-name">تقنية</span>
+            <span class="brand-sub">TAQNIA HUB</span>
+          </div>
+        </a>
+
+        <nav class="main-nav" aria-label="التنقل الرئيسي">
+          <a href="#catalog" class="nav-link">التطبيقات</a>
+          <a href="#updates" class="nav-link">سجل التحديثات</a>
+          <a href="#infrastructure" class="nav-link">البنية السحابية</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="open-studio-btn"
+            class="btn btn-primary"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="17 8 12 3 7 8" />
+              <line x1="12" y1="3" x2="12" y2="15" />
+            </svg>
+            <span>رفع / إدارة</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-eyebrow">مستودع تطبيقات موثوق ومجاني بالكامل</p>
+            <h1 class="hero-title">
+              منصتك الخاصة لنشر التطبيقات والأدوات التقنية بأعلى درجات الموثوقية
+            </h1>
+            <p class="hero-lead">
+              بديل احترافي وآمن لمواقع الرفع العشوائية. استعرض وحمّل تطبيقات الأندرويد وبرامج سطح المكتب وتطبيقات الويب المباشرة مع سجل تحديثات دوري وروابط سحابية سريعة ومجانية.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#catalog" class="btn btn-primary btn-lg" id="hero-browse-btn">
+                استعراض التطبيقات
+              </a>
+              <button type="button" id="hero-publish-btn" class="btn btn-secondary btn-lg">
+                نشر تطبيق جديد
+              </button>
+            </div>
+
+            <dl class="hero-metrics" aria-label="إحصائيات المنصة">
+              <div class="metric-item">
+                <dt>التطبيقات المنشورة</dt>
+                <dd id="metric-apps-count">0</dd>
+              </div>
+              <div class="metric-item">
+                <dt>التخزين السحابي</dt>
+                <dd>GitHub Releases</dd>
+              </div>
+              <div class="metric-item">
+                <dt>الاستضافة</dt>
+                <dd>Vercel / Cloudflare</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-media">
+            <figure class="hero-frame">
+              <img
+                src="/images/taqnia-hero.jpg"
+                alt="عرض بصري لتطبيقات وأدوات منصة تقنية"
+                width="1280"
+                height="720"
+                fetchpriority="high"
+                class="hero-image"
+              />
+              <figcaption class="hero-caption">
+                <span>بنية سحابية مستقلة</span>
+                <span class="caption-sep" aria-hidden="true">•</span>
+                <span>فحص SHA-256 لكل إصدار</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog Section -->
+      <section id="catalog" class="catalog-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">مكتبة التطبيقات والتقنيات</h2>
+              <p class="section-subtitle">
+                جميع الملفات والروابط مفحوصة ومستضافة على بنية سحابية موثوقة بدون إعلانات أو روابط مضللة.
+              </p>
+            </div>
+          </div>
+
+          <search class="filter-bar" aria-label="البحث وتصفية التطبيقات">
+            <form id="search-form" class="search-form" role="search">
+              <div class="search-input-wrap">
+                <label for="search-input" class="visually-hidden">ابحث عن تطبيق أو أداة</label>
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input
+                  type="search"
+                  id="search-input"
+                  name="q"
+                  placeholder="ابحث بالاسم، الوصف، أو التقنية (مثال: APK، أداة، ذكاء اصطناعي)..."
+                  autocomplete="off"
+                  autocorrect="off"
+                  spellcheck="false"
+                />
+              </div>
+
+              <div class="sort-wrap">
+                <label for="sort-select" class="visually-hidden">ترتيب حسب</label>
+                <select id="sort-select" name="sort" aria-label="ترتيب التطبيقات">
+                  <option value="updated">الأحدث تحديثاً</option>
+                  <option value="featured">المميزة أولاً</option>
+                  <option value="name">الترتيب الأبجدي</option>
+                </select>
+              </div>
+            </form>
+
+            <div class="category-tabs" role="tablist" aria-label="تصنيفات التطبيقات">
+              <button type="button" role="tab" aria-selected="true" class="tab-btn active" data-category="all">
+                الكل
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="tab-btn" data-category="apk">
+                تطبيقات أندرويد (APK)
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="tab-btn" data-category="desktop">
+                برامج سطح المكتب
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="tab-btn" data-category="webapp">
+                تطبيقات ويب مباشرة
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="tab-btn" data-category="tool">
+                أدوات المطورين
+              </button>
+            </div>
+          </search>
+
+          <div id="apps-grid" class="apps-grid" aria-live="polite"></div>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <p class="empty-title">لم يتم العثور على تطبيقات مطابقة</p>
+            <p class="empty-desc">جرّب تغيير كلمات البحث أو اختيار تصنيف آخر.</p>
+            <button type="button" id="reset-filters-btn" class="btn btn-secondary">
+              إعادة ضبط الفلاتر
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recent Updates Timeline -->
+      <section id="updates" class="updates-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">آخر التحديثات الدورية</h2>
+              <p class="section-subtitle">
+                توثيق شفاف لكل إصدار جديد وتحسين أمني أو وظيفي على التطبيقات المنشورة.
+              </p>
+            </div>
+          </div>
+          <ol id="updates-timeline" class="updates-list"></ol>
+        </div>
+      </section>
+
+      <!-- Infrastructure & Trust Section -->
+      <section id="infrastructure" class="infra-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">بنية استضافة وتخزين مجانية وموثوقة</h2>
+              <p class="section-subtitle">
+                مصممة لتعمل بدون أي تكاليف شهرية مع سرعة تحميل عالية وإمكانية التحديث المباشر في أي وقت.
+              </p>
+            </div>
+          </div>
+          <div class="infra-grid">
+            <article class="infra-card">
+              <span class="infra-index">01</span>
+              <h3>استضافة سحابية عالمية</h3>
+              <p>
+                جاهز للنشر الفوري على <strong>Vercel</strong> أو <strong>Cloudflare Pages</strong> مجاناً بشهادة SSL تلقائية وشبكة توصيل محتوى CDN سريعة.
+              </p>
+            </article>
+            <article class="infra-card">
+              <span class="infra-index">02</span>
+              <h3>مساحة تخزين مجانية للتطبيقات</h3>
+              <p>
+                ملفات APK و EXE و ZIP تُرفع عبر <strong>GitHub Releases</strong> (حتى 2 جيجابايت للملف مجاناً) أو <strong>Google Drive</strong> بروابط مباشرة نظيفة.
+              </p>
+            </article>
+            <article class="infra-card">
+              <span class="infra-index">03</span>
+              <h3>تحديثات دورية بضغطة زر</h3>
+              <p>
+                يمكنك رفع التطبيقات وتحديث الإصدارات مباشرة من استوديو النشر داخل الموقع أو عبر المساعد الذكي ليتم التحديث تلقائياً.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="/images/taqnia-emblem.jpg" alt="" width="28" height="28" class="footer-logo" />
+          <span>منصة تقنية (Taqnia) — جميع الحقوق محفوظة &copy; <span id="footer-year">2026</span></span>
+        </div>
+        <div class="footer-meta">
+          <span>تعمل على بنية سحابية مفتوحة ومجانية</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- App Details Modal -->
+    <dialog id="app-details-dialog" class="modal-dialog modal-lg" closedby="any" aria-labelledby="details-title">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div class="modal-title-group">
+            <span id="details-category-badge" class="badge"></span>
+            <h1 id="details-title" class="modal-title">اسم التطبيق</h1>
+          </div>
+          <button type="button" id="close-details-btn" class="icon-btn" aria-label="إغلاق نافذة التفاصيل">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-body" id="details-body">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Publisher Studio Modal -->
+    <dialog id="studio-dialog" class="modal-dialog modal-lg" closedby="any" aria-labelledby="studio-title">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div class="modal-title-group">
+            <span class="badge badge-gold">استوديو النشر</span>
+            <h1 id="studio-title" class="modal-title">رفع وإدارة التطبيقات</h1>
+          </div>
+          <button type="button" id="close-studio-btn" class="icon-btn" aria-label="إغلاق استوديو النشر">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="studio-tabs" role="tablist" aria-label="أقسام استوديو النشر">
+          <button type="button" role="tab" aria-selected="true" class="studio-tab active" data-studio-tab="publish">
+            نشر تطبيق / تحديث
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="studio-tab" data-studio-tab="settings">
+            الربط السحابي (GitHub)
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <!-- Publish Tab -->
+          <div id="studio-panel-publish" class="studio-panel">
+            <form id="publish-form" class="studio-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="app-name">اسم التطبيق <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="app-name"
+                    name="name"
+                    required
+                    minlength="2"
+                    placeholder="مثال: محرر تقنية السريع"
+                    data-error="app-name-error"
+                  />
+                  <div id="app-name-error" class="error-msg">يرجى إدخال اسم التطبيق (حرفان على الأقل).</div>
+                </div>
+
+                <div class="form-field">
+                  <label for="app-version">رقم الإصدار <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="app-version"
+                    name="version"
+                    required
+                    pattern="v?\d+\.\d+(\.\d+)?"
+                    placeholder="v1.0.0"
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    data-error="app-version-error"
+                  />
+                  <div id="app-version-error" class="error-msg">أدخل رقم إصدار صحيح مثل v1.0.0.</div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="app-category">التصنيف <span class="req" aria-hidden="true">*</span></label>
+                  <select id="app-category" name="category" required>
+                    <option value="apk">تطبيق أندرويد (APK)</option>
+                    <option value="desktop">برنامج سطح المكتب (EXE / ZIP)</option>
+                    <option value="webapp">تطبيق ويب مباشر (Web App)</option>
+                    <option value="tool">أداة مطورين / سكريبت</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="app-platform">النظام / البيئة المدعومة</label>
+                  <input
+                    type="text"
+                    id="app-platform"
+                    name="platform"
+                    placeholder="مثال: Android 10+ أو Windows 11 أو Web"
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="app-summary">وصف مختصر <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="app-summary"
+                  name="summary"
+                  required
+                  minlength="10"
+                  maxlength="160"
+                  placeholder="سطر تعريفي يظهر في بطاقة التطبيق..."
+                  data-error="app-summary-error"
+                />
+                <div id="app-summary-error" class="error-msg">يرجى كتابة وصف مختصر (10 أحرف على الأقل).</div>
+              </div>
+
+              <div class="form-field">
+                <label for="app-description">الوصف التفصيلي والمميزات</label>
+                <textarea
+                  id="app-description"
+                  name="description"
+                  rows="3"
+                  placeholder="اشرح مميزات التطبيق وكيفية استخدامه..."
+                ></textarea>
+              </div>
+
+              <!-- Direct File Upload to GitHub Releases -->
+              <div class="upload-box">
+                <div class="upload-box-header">
+                  <strong>رفع ملف مباشرة إلى السحابة (GitHub Releases)</strong>
+                  <span class="hint-inline">اختياري — إذا كنت قد ربطت حساب GitHub</span>
+                </div>
+                <div class="upload-controls">
+                  <input type="file" id="app-file-input" class="file-input" />
+                  <button type="button" id="upload-release-btn" class="btn btn-secondary">
+                    رفع الملف واستخراج الرابط
+                  </button>
+                </div>
+                <p id="upload-status" class="upload-status" role="status" aria-live="polite"></p>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="app-url">رابط التحميل المباشر أو رابط تطبيق الويب <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="url"
+                    id="app-url"
+                    name="downloadUrl"
+                    required
+                    placeholder="https://github.com/.../releases/download/..."
+                    autocorrect="off"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    data-error="app-url-error"
+                  />
+                  <div id="app-url-error" class="error-msg">يرجى إدخال رابط صحيح يبدأ بـ https://.</div>
+                </div>
+
+                <div class="form-field">
+                  <label for="app-size">حجم الملف / النوع</label>
+                  <input
+                    type="text"
+                    id="app-size"
+                    name="fileSize"
+                    placeholder="مثال: 18.4 MB أو تطبيق ويب"
+                  />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="app-changelog">ملاحظات التحديث (Changelog)</label>
+                <input
+                  type="text"
+                  id="app-changelog"
+                  name="changelog"
+                  placeholder="مثال: تحسين الأداء وإضافة الوضع الداكن..."
+                />
+              </div>
+
+              <div id="publish-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+
+              <div class="form-actions">
+                <button type="submit" id="publish-submit-btn" class="btn btn-primary">
+                  حفظ ونشر في المنصة
+                </button>
+                <button type="button" id="export-json-btn" class="btn btn-secondary">
+                  نسخ كود JSON للتحديث
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Settings Tab -->
+          <div id="studio-panel-settings" class="studio-panel" hidden>
+            <form id="github-settings-form" class="studio-form" novalidate>
+              <p class="settings-intro">
+                اربط مستودع GitHub الخاص بك لرفع ملفات التطبيقات مباشرة إلى <strong>GitHub Releases</strong> (مساحة مجانية) وتحديث بيانات الموقع تلقائياً عند كل نشر على Vercel أو Cloudflare Pages.
+              </p>
+
+              <div class="form-field">
+                <label for="gh-repo">اسم المستودع (owner/repo)</label>
+                <input
+                  type="text"
+                  id="gh-repo"
+                  name="repo"
+                  placeholder="mohamedaymanpro3-create/taqnia-hub"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="gh-token">رمز الوصول الشخصي (GitHub Personal Access Token)</label>
+                <span id="gh-token-hint" class="field-hint">يُحفظ محلياً في متصفحك فقط ولا يُرسل لأي طرف ثالث.</span>
+                <input
+                  type="password"
+                  id="gh-token"
+                  name="token"
+                  placeholder="github_pat_... أو ghp_..."
+                  autocomplete="off"
+                  aria-describedby="gh-token-hint"
+                />
+              </div>
+
+              <div id="settings-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">حفظ إعدادات الربط</button>
+                <button type="button" id="clear-settings-btn" class="btn btn-secondary">مسح الإعدادات المحلية</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
