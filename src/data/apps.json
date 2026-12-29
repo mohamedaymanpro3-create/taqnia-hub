@@ -151,6 +151,83 @@
     ]
   },
   {
+    "id": "ma-download",
+    "name": "M A Download — مدير التحميل السريع",
+    "monogram": "ت",
+    "image": "/images/ma-download-cover.jpg",
+    "category": "tool",
+    "platforms": ["tool", "desktop", "apk"],
+    "categoryLabel": "كمبيوتر • هاتف",
+    "version": "v1.0.0",
+    "platform": "Windows • Android",
+    "summary": "تطبيق M A Download لتحميل الملفات والوسائط بسرعة عالية واستقرار كامل على الكمبيوتر والهاتف.",
+    "description": "مدير تحميلات متكامل من تطوير أ/ محمد أيمن، يدعم تنزيل الملفات والوسائط بسهولة وسرعة على نظامي Windows وأندرويد بواجهة نظيفة وخالية من الإعلانات.",
+    "downloadUrl": "/downloads/MADownload.exe",
+    "hostLabel": "مباشر على تقنية",
+    "fileSize": "59.3 MB / 53.1 MB",
+    "sha256": "e6920d5a0deeb352463e6ca9b9f97d88ad3833e7112bd27c0c69b5accc890a6c",
+    "updatedAt": "2026-12-29",
+    "featured": true,
+    "verified": true,
+    "downloads": [
+      {
+        "kind": "desktop",
+        "shortLabel": "للكمبيوتر (EXE)",
+        "label": "تحميل للكمبيوتر — Windows (MADownload.exe)",
+        "fileName": "MADownload.exe",
+        "fileSize": "59.3 MB",
+        "url": "/downloads/MADownload.exe",
+        "sha256": "e6920d5a0deeb352463e6ca9b9f97d88ad3833e7112bd27c0c69b5accc890a6c"
+      },
+      {
+        "kind": "apk",
+        "shortLabel": "للهاتف (APK)",
+        "label": "تحميل للهاتف — أندرويد (MADownload.apk)",
+        "fileName": "MADownload.apk",
+        "fileSize": "53.1 MB",
+        "url": "/downloads/MADownload.apk",
+        "sha256": "b7c425e44e8ff19844d7de4e2229769609a7b2d5afd4fefe0a129badc927b7c8"
+      }
+    ],
+    "changelog": [
+      "v1.0.0 — حفظ ورفع نسختي الكمبيوتر (EXE) والأندرويد (APK) بشكل دائم على منصة تقنية."
+    ]
+  },
+  {
+    "id": "fajr-alarm",
+    "name": "منبه الفجر (Fajr Alarm)",
+    "monogram": "ف",
+    "image": "/images/fajr-alarm-cover.jpg",
+    "category": "apk",
+    "platforms": ["apk"],
+    "categoryLabel": "للهاتف (Android)",
+    "version": "v1.0.0",
+    "platform": "Android",
+    "summary": "تطبيق منبه الفجر الذكي للاستيقاظ لصلاة الفجر بدقة وموثوقية عالية بدون تعقيد أو إعلانات.",
+    "description": "تطبيق منبه الفجر من تطوير أ/ محمد أيمن، مصمم بواجهة عربية مريحة للتنبيه الدقيق لصلاة الفجر والصلوات اليومية على أجهزة أندرويد.",
+    "downloadUrl": "/downloads/FajrAlarm.apk",
+    "hostLabel": "مباشر على تقنية",
+    "fileSize": "4.9 MB",
+    "sha256": "bbbe29094d23cecc98e86accd7a8f6efb13f6c23dd1612a67a4922b73a2e0ff4",
+    "updatedAt": "2026-12-29",
+    "featured": false,
+    "verified": true,
+    "downloads": [
+      {
+        "kind": "apk",
+        "shortLabel": "للهاتف (APK)",
+        "label": "تحميل للهاتف — أندرويد (FajrAlarm.apk)",
+        "fileName": "FajrAlarm.apk",
+        "fileSize": "4.9 MB",
+        "url": "/downloads/FajrAlarm.apk",
+        "sha256": "bbbe29094d23cecc98e86accd7a8f6efb13f6c23dd1612a67a4922b73a2e0ff4"
+      }
+    ],
+    "changelog": [
+      "v1.0.0 — حفظ ورفع تطبيق منبه الفجر APK بشكل دائم على منصة تقنية."
+    ]
+  },
+  {
     "id": "mizan-android",
     "name": "مِيزان (Mizan)",
     "monogram": "م",
