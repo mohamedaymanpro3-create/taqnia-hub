@@ -12,4 +12,6 @@ coverage/
 *.map
 *.d.ts
 *.tsbuildinfo
-src/
+src/*
+!src/data/
+!src/data/apps.json

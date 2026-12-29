@@ -1,6 +1,7 @@
 [
   {
     "id": "mohamed-ayman-reels-studio",
+    "githubRepo": "mohamedaymanpro3-create/mohamed-ayman-reels-studio",
     "name": "استوديو ريلز محمد أيمن",
     "monogram": "ر",
     "image": "/images/reels-studio-cover.jpg",
@@ -64,19 +65,21 @@
   },
   {
     "id": "qirtas-pdf",
+    "githubRepo": "mohamedaymanpro3-create/qirtas-pdf",
+    "preferStaticVersion": true,
     "name": "قِرْطَاس PDF — قارئ ومحرر PDF العربي",
     "monogram": "ق",
     "image": "/images/qirtas-pdf-cover.jpg",
     "category": "desktop",
-    "platforms": ["desktop"],
-    "categoryLabel": "للكمبيوتر (Windows)",
-    "version": "v2.6.3",
-    "platform": "Windows 10 / 11 (x64)",
+    "platforms": ["desktop", "apk", "webapp"],
+    "categoryLabel": "كمبيوتر • هاتف • ويب",
+    "version": "v2.6.4",
+    "platform": "Windows • Android • Web (PWA)",
     "summary": "تطبيق عربي مجاني لقراءة وكتابة وتحرير وتحويل ملفات PDF مع سبورة تفاعلية، ماسح ضوئي، وذكاء اصطناعي محلي.",
-    "description": "قِرْطَاس PDF هو رفيقك المتكامل للكتب والمستندات على ويندوز: يدعم الفتح المباشر من مستكشف الملفات، 6 وضعيات قراءة مريحة للعين، سبورة كاملة للشرح، مفضلات وحفظ دائم للجلسات والتسجيلات، وماسح ضوئي ذكي يعمل بدون إنترنت.",
+    "description": "قِرْطَاس PDF هو رفيقك المتكامل للكتب والمستندات على الكمبيوتر والهاتف والويب: يدعم الفتح المباشر من مستكشف الملفات، 6 وضعيات قراءة مريحة للعين، سبورة كاملة للشرح، مفضلات وحفظ دائم للجلسات والتسجيلات، وماسح ضوئي ذكي يعمل بدون إنترنت.",
     "downloadUrl": "/downloads/Qirtas-PDF-Setup-2.6.3.exe",
     "hostLabel": "مباشر على تقنية",
-    "fileSize": "160.2 MB",
+    "fileSize": "160.2 MB / APK / Web",
     "sha256": "bef94abe02970626b9ab3ec1432ec881efd0fe7fbf308a0f6e3f4489c4cbeada",
     "updatedAt": "2026-12-29",
     "featured": true,
@@ -85,7 +88,7 @@
       {
         "kind": "desktop",
         "shortLabel": "للكمبيوتر (تثبيت)",
-        "label": "تحميل للكمبيوتر — نسخة التثبيت (Setup EXE)",
+        "label": "تحميل للكمبيوتر — نسخة التثبيت (Setup EXE v2.6.3)",
         "fileName": "Qirtas-PDF-Setup-2.6.3.exe",
         "fileSize": "160.2 MB",
         "url": "/downloads/Qirtas-PDF-Setup-2.6.3.exe",
@@ -94,17 +97,34 @@
       {
         "kind": "desktop",
         "shortLabel": "للكمبيوتر (محمول)",
-        "label": "تحميل للكمبيوتر — نسخة محمولة (Portable EXE)",
+        "label": "تحميل للكمبيوتر — نسخة محمولة (Portable EXE v2.6.3)",
         "fileName": "Qirtas-PDF-Portable-2.6.3.exe",
         "fileSize": "133.0 MB",
         "url": "/downloads/Qirtas-PDF-Portable-2.6.3.exe",
         "sha256": "9fb5eb633cced8e7475d38170189264b4f46d6c828ad6a4ca4dce539ae886e04"
+      },
+      {
+        "kind": "apk",
+        "shortLabel": "للهاتف (APK v2.6.4)",
+        "label": "تحميل للهاتف — أندرويد (qirtas-pdf-v2.6.4.apk)",
+        "fileName": "qirtas-pdf-v2.6.4.apk",
+        "fileSize": "تحديث v2.6.4",
+        "url": "/downloads/qirtas-pdf-v2.6.4.apk"
+      },
+      {
+        "kind": "webapp",
+        "shortLabel": "نسخة الويب",
+        "label": "تشغيل نسخة الويب المباشرة (PWA)",
+        "fileName": "Qirtas Web App",
+        "fileSize": "تطبيق ويب",
+        "url": "https://qirtas-pdf-470999056270.europe-west3.run.app",
+        "openNewTab": true
       }
     ],
     "changelog": [
-      "v2.6.3 — إصلاح فتح ملفات PDF مباشرة من مستكشف Windows.",
-      "v2.6.1 — حفظ دائم للكتب والمفضلات والجلسات والتسجيلات.",
-      "v2.6.0 — مفضلات، 6 وضعيات قراءة مريحة، وشريط تكبير سفلي سلس."
+      "v2.6.4 (Android) — تحديث نسخة الأندرويد المباشرة APK.",
+      "v2.6.3 (Windows) — إصلاح فتح ملفات PDF مباشرة من مستكشف Windows.",
+      "v2.6.1 — حفظ دائم للكتب والمفضلات والجلسات والتسجيلات."
     ]
   },
   {

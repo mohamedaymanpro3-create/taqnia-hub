@@ -152,7 +152,7 @@ function renderCatalog() {
 
       const downloadButtonsHtml = downloads
         .map((dl, idx) => {
-          const isWebInline = dl.kind === 'webapp' && String(dl.url).includes('inline=1');
+          const isWebInline = dl.openNewTab || (dl.kind === 'webapp' && String(dl.url).includes('inline=1'));
           const primaryClass = idx === 0 ? ' is-primary' : '';
           const downloadAttr = isWebInline ? 'target="_blank" rel="noopener noreferrer"' : `download="${escapeHtml(dl.fileName || '')}"`;
           return `
@@ -628,3 +628,20 @@ setupDialogLightDismiss(studioDialog);
 initFormAriaSync(publishForm);
 renderCatalog();
 renderUpdatesTimeline();
+
+async function loadLiveAppsFromServer() {
+  try {
+    const res = await fetch('/api/apps');
+    if (!res.ok) return;
+    const data = await res.json();
+    if (Array.isArray(data.apps) && data.apps.length) {
+      state.apps = mergeApps(data.apps, loadLocalApps());
+      renderCatalog();
+      renderUpdatesTimeline();
+    }
+  } catch {
+    // Fallback gracefully to bundled apps.json when running static preview
+  }
+}
+
+loadLiveAppsFromServer();
