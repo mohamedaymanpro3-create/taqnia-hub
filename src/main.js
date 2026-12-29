@@ -100,7 +100,10 @@ function showToast(message) {
 function getFilteredApps() {
   const q = state.query.trim().toLowerCase();
   let list = state.apps.filter((app) => {
-    const matchCat = state.category === 'all' || app.category === state.category;
+    const matchCat =
+      state.category === 'all' ||
+      app.category === state.category ||
+      (Array.isArray(app.platforms) && app.platforms.includes(state.category));
     if (!matchCat) return false;
     if (!q) return true;
     const haystack = `${app.name} ${app.summary} ${app.description} ${app.platform} ${app.categoryLabel}`.toLowerCase();
@@ -131,11 +134,48 @@ function renderCatalog() {
   emptyState.hidden = true;
   appsGrid.innerHTML = list
     .map((app) => {
-      const actionLabel = app.category === 'webapp' ? 'فتح التطبيق' : 'التفاصيل والتحميل';
       const monogram = escapeHtml(app.monogram || app.name.charAt(0) || 'ت');
       const coverHtml = app.image
         ? `<div class="app-cover-wrap"><img src="${escapeHtml(app.image)}" alt="صورة ${escapeHtml(app.name)}" class="app-cover" loading="lazy" /></div>`
         : '';
+
+      const downloads = Array.isArray(app.downloads) && app.downloads.length
+        ? app.downloads
+        : [
+            {
+              kind: app.category,
+              shortLabel: app.category === 'webapp' ? 'نسخة الويب' : 'تحميل مباشر',
+              fileName: '',
+              url: app.downloadUrl,
+            },
+          ];
+
+      const downloadButtonsHtml = downloads
+        .map((dl, idx) => {
+          const isWebInline = dl.kind === 'webapp' && String(dl.url).includes('inline=1');
+          const primaryClass = idx === 0 ? ' is-primary' : '';
+          const downloadAttr = isWebInline ? 'target="_blank" rel="noopener noreferrer"' : `download="${escapeHtml(dl.fileName || '')}"`;
+          return `
+            <a href="${escapeHtml(dl.url)}" ${downloadAttr} class="card-dl-btn${primaryClass}">
+              <span>${escapeHtml(dl.shortLabel || dl.label)}</span>
+            </a>
+          `;
+        })
+        .join('');
+
+      const updates = Array.isArray(app.changelog) && app.changelog.length
+        ? app.changelog.slice(0, 3)
+        : [`${app.version} — إصدار جاهز للتحميل المباشر.`];
+
+      const updatesHtml = `
+        <div class="card-updates">
+          <span class="card-updates-title">تحديثات التطبيق</span>
+          <ul class="card-updates-list">
+            ${updates.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}
+          </ul>
+        </div>
+      `;
+
       return `
         <article class="app-card" data-app-id="${escapeHtml(app.id)}">
           <div>
@@ -151,34 +191,23 @@ function renderCatalog() {
                   </div>
                 </div>
               </div>
-              ${app.verified ? '<span class="badge badge-verified">موثّق</span>' : ''}
+              ${app.verified ? '<span class="badge badge-verified">مباشر</span>' : ''}
             </div>
 
-            <p class="app-summary" style="margin-top: 1rem;">${escapeHtml(app.summary)}</p>
+            <p class="app-summary" style="margin-top: 0.9rem;">${escapeHtml(app.summary)}</p>
           </div>
 
           <div>
-            <div class="app-specs">
-              <span>${escapeHtml(app.platform || 'متعدد المنصات')}</span>
-              <span aria-hidden="true">•</span>
-              <span>${escapeHtml(app.fileSize || 'مباشر')}</span>
-              <span aria-hidden="true">•</span>
-              <span>${escapeHtml(app.hostLabel || 'GitHub Releases')}</span>
+            <div class="card-downloads-grid">
+              ${downloadButtonsHtml}
             </div>
 
-            <div class="app-card-actions" style="margin-top: 1rem;">
-              <button type="button" class="btn btn-primary btn-sm details-trigger" data-id="${escapeHtml(app.id)}">
-                ${actionLabel}
+            ${updatesHtml}
+
+            <div class="app-card-actions" style="margin-top: 0.85rem;">
+              <button type="button" class="btn btn-secondary btn-sm details-trigger" data-id="${escapeHtml(app.id)}" style="width:100%;">
+                التفاصيل وبصمات الأمان (SHA-256)
               </button>
-              <a
-                href="${escapeHtml(app.downloadUrl)}"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-secondary btn-sm"
-                aria-label="رابط مباشر لـ ${escapeHtml(app.name)}"
-              >
-                رابط مباشر
-              </a>
             </div>
           </div>
         </article>
