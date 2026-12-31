@@ -265,26 +265,26 @@
     "category": "tool",
     "platforms": ["tool", "desktop", "apk"],
     "categoryLabel": "كمبيوتر • هاتف",
-    "version": "v1.0.0",
-    "platform": "Windows • Android",
-    "summary": "تطبيق M A Download لتحميل الملفات والوسائط بسرعة عالية واستقرار كامل على الكمبيوتر والهاتف.",
-    "description": "مدير تحميلات متكامل من تطوير أ/ محمد أيمن، يدعم تنزيل الملفات والوسائط بسهولة وسرعة على نظامي Windows وأندرويد بواجهة نظيفة وخالية من الإعلانات.",
-    "downloadUrl": "/downloads/MADownload.exe",
+    "version": "v2.0.0",
+    "platform": "Windows x64 • Android",
+    "summary": "تطبيق M A Download لتحميل الفيديوهات والصوتيات بأعلى جودة مع محرك yt-dlp التلقائي وواجهة كمبيوتر مطورة.",
+    "description": "الإصدار v2.0.0 المطور للكمبيوتر من M A Download: يدعم تحليل الروابط ومعاينة الفيديو قبل التحميل، اختيار الجودة حتى 1080p/4K أو الصوت فقط، تثبيت محرك yt-dlp تلقائياً، وتتبع التقدم الفوري بدون توقف عند 0%.",
+    "downloadUrl": "/downloads/MADownload-Desktop-v2.0.exe",
     "hostLabel": "مباشر على تقنية",
-    "fileSize": "59.3 MB / 53.1 MB",
-    "sha256": "e6920d5a0deeb352463e6ca9b9f97d88ad3833e7112bd27c0c69b5accc890a6c",
-    "updatedAt": "2026-12-29",
+    "fileSize": "6.8 MB / 53.1 MB",
+    "sha256": "54defdc5e3a842f14ae7e9f3c7523618eadead675f982633f68e7180bdb05d29",
+    "updatedAt": "2026-12-31",
     "featured": true,
     "verified": true,
     "downloads": [
       {
         "kind": "desktop",
-        "shortLabel": "للكمبيوتر (EXE)",
-        "label": "تحميل للكمبيوتر — Windows (MADownload.exe)",
-        "fileName": "MADownload.exe",
-        "fileSize": "59.3 MB",
-        "url": "/downloads/MADownload.exe",
-        "sha256": "e6920d5a0deeb352463e6ca9b9f97d88ad3833e7112bd27c0c69b5accc890a6c"
+        "shortLabel": "للكمبيوتر (EXE v2.0)",
+        "label": "تحميل للكمبيوتر — Windows x64 (MADownload-Desktop-v2.0.exe)",
+        "fileName": "MADownload-Desktop-v2.0.exe",
+        "fileSize": "6.8 MB",
+        "url": "/downloads/MADownload-Desktop-v2.0.exe",
+        "sha256": "54defdc5e3a842f14ae7e9f3c7523618eadead675f982633f68e7180bdb05d29"
       },
       {
         "kind": "apk",
@@ -297,7 +297,8 @@
       }
     ],
     "changelog": [
-      "v1.0.0 — حفظ ورفع نسختي الكمبيوتر (EXE) والأندرويد (APK) بشكل دائم على منصة تقنية."
+      "v2.0.0 — إعادة بناء نسخة الكمبيوتر بالكامل بمحرك yt-dlp التلقائي، شريط تقدم حي، وزر فتح مجلد التحميلات.",
+      "v1.0.0 — حفظ ورفع نسختي الكمبيوتر والأندرويد على منصة تقنية."
     ]
   }
 ]
