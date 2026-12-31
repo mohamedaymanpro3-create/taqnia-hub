@@ -272,7 +272,7 @@
     "downloadUrl": "/downloads/MADownload-Desktop-v2.0.exe",
     "hostLabel": "مباشر على تقنية",
     "fileSize": "6.8 MB / 53.1 MB",
-    "sha256": "54defdc5e3a842f14ae7e9f3c7523618eadead675f982633f68e7180bdb05d29",
+    "sha256": "e7c08b6c998aed20d38ec2e6fff8f032788c329ff6506c2f0325cfa140d67047",
     "updatedAt": "2026-12-31",
     "featured": true,
     "verified": true,
@@ -284,7 +284,7 @@
         "fileName": "MADownload-Desktop-v2.0.exe",
         "fileSize": "6.8 MB",
         "url": "/downloads/MADownload-Desktop-v2.0.exe",
-        "sha256": "54defdc5e3a842f14ae7e9f3c7523618eadead675f982633f68e7180bdb05d29"
+        "sha256": "e7c08b6c998aed20d38ec2e6fff8f032788c329ff6506c2f0325cfa140d67047"
       },
       {
         "kind": "apk",
