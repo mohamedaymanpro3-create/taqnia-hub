@@ -28,14 +28,18 @@ const MIME_TYPES = {
 
 // Known upstream assets (also dynamically extended by GitHub Releases auto-sync)
 const STATIC_UPSTREAM_ASSETS = {
-  'Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe':
-    'https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe',
-  'Mohamed-Ayman-Reels-Studio-Portable-2.2.0.exe':
-    'https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v2.2.0/Mohamed-Ayman-Reels-Studio-Portable-2.2.0.exe',
-  'Qirtas-PDF-Setup-2.6.3.exe':
-    'https://github.com/mohamedaymanpro3-create/qirtas-pdf/releases/download/v2.6.3-windows/Qirtas-PDF-Setup-2.6.3.exe',
-  'Qirtas-PDF-Portable-2.6.3.exe':
-    'https://github.com/mohamedaymanpro3-create/qirtas-pdf/releases/download/v2.6.3-windows/Qirtas-PDF-Portable-2.6.3.exe',
+  'Mohamed-Ayman-Reels-Studio-Setup-4.0.0.exe':
+    'https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v4.0.0/Mohamed-Ayman-Reels-Studio-Setup-4.0.0.exe',
+  'Mohamed-Ayman-Reels-Studio-Portable-4.0.0.exe':
+    'https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v4.0.0/Mohamed-Ayman-Reels-Studio-Portable-4.0.0.exe',
+  'mohamed-ayman-reels-studio.apk':
+    'https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v4.0.0/mohamed-ayman-reels-studio.apk',
+  'reels-studio-standalone.html':
+    'https://github.com/mohamedaymanpro3-create/mohamed-ayman-reels-studio/releases/download/v4.0.0/reels-studio-standalone.html',
+  'Qirtas-PDF-Setup-2.6.6.exe':
+    'https://github.com/mohamedaymanpro3-create/qirtas-pdf/releases/download/v2.6.6-windows/Qirtas-PDF-Setup-2.6.6.exe',
+  'Qirtas-PDF-Portable-2.6.6.exe':
+    'https://github.com/mohamedaymanpro3-create/qirtas-pdf/releases/download/v2.6.6-windows/Qirtas-PDF-Portable-2.6.6.exe',
   'qirtas-pdf-v2.6.4.apk':
     'https://qirtas-pdf-470999056270.europe-west3.run.app/downloads/qirtas-pdf-v2.6.4.apk',
 };

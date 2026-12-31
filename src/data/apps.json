@@ -8,100 +8,99 @@
     "category": "desktop",
     "platforms": ["desktop", "apk", "webapp"],
     "categoryLabel": "كمبيوتر • هاتف • ويب",
-    "version": "v2.2.0",
+    "version": "v4.0.0",
     "platform": "Windows • Android • Web",
     "summary": "أداة متكاملة لمونتاج الريلز التعليمية العربية (9:16) مع كابشن عربي متزامن، قص السكتات تلقائياً، وعزل الخلفية محلياً 100%.",
     "description": "استوديو ريلز محمد أيمن هو منصة متكاملة ومجانية 100% لصناعة الريلز التعليمية والاحترافية: قص السكتات والتكرارات بضغطة واحدة، توليد كابشن عربي متزامن مع الصوت، عزل الخلفية بدون كروما، إضافة انتقالات ومؤثرات صوتية، وتصدير عالي الجودة لجميع المنصات.",
-    "downloadUrl": "/downloads/Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe",
+    "downloadUrl": "/downloads/Mohamed-Ayman-Reels-Studio-Setup-4.0.0.exe",
     "hostLabel": "مباشر على تقنية",
-    "fileSize": "79.6 MB / 1.1 MB",
-    "sha256": "efbeb6e7706e68601e83a0edd0617df3632b05ce69dfd36c1fb5c61fbe3c84b7",
-    "updatedAt": "2026-12-29",
+    "fileSize": "79.8 MB / 1.3 MB",
+    "sha256": "c9dd81e34468f288885b59ce45e24206e0e0a136cb830ee9bd7d2512a67e8ab7",
+    "updatedAt": "2026-12-30",
     "featured": true,
     "verified": true,
     "downloads": [
       {
         "kind": "desktop",
         "shortLabel": "للكمبيوتر (تثبيت)",
-        "label": "تحميل للكمبيوتر — نسخة التثبيت (Setup EXE)",
-        "fileName": "Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe",
-        "fileSize": "79.6 MB",
-        "url": "/downloads/Mohamed-Ayman-Reels-Studio-Setup-2.2.0.exe",
-        "sha256": "efbeb6e7706e68601e83a0edd0617df3632b05ce69dfd36c1fb5c61fbe3c84b7"
+        "label": "تحميل للكمبيوتر — نسخة التثبيت (Setup EXE v4.0.0)",
+        "fileName": "Mohamed-Ayman-Reels-Studio-Setup-4.0.0.exe",
+        "fileSize": "79.8 MB",
+        "url": "/downloads/Mohamed-Ayman-Reels-Studio-Setup-4.0.0.exe",
+        "sha256": "c9dd81e34468f288885b59ce45e24206e0e0a136cb830ee9bd7d2512a67e8ab7"
       },
       {
         "kind": "desktop",
         "shortLabel": "للكمبيوتر (محمول)",
-        "label": "تحميل للكمبيوتر — نسخة محمولة (Portable EXE)",
-        "fileName": "Mohamed-Ayman-Reels-Studio-Portable-2.2.0.exe",
-        "fileSize": "79.4 MB",
-        "url": "/downloads/Mohamed-Ayman-Reels-Studio-Portable-2.2.0.exe",
-        "sha256": "8f75cb178d18536a1ed1c8bea148d54757a1c2a0e8cca2b1ff1e0ad515fe7bad"
+        "label": "تحميل للكمبيوتر — نسخة محمولة (Portable EXE v4.0.0)",
+        "fileName": "Mohamed-Ayman-Reels-Studio-Portable-4.0.0.exe",
+        "fileSize": "79.6 MB",
+        "url": "/downloads/Mohamed-Ayman-Reels-Studio-Portable-4.0.0.exe",
+        "sha256": "caf278af164e8e2b5446675716fdaa8d0df0f8b50d898e54a0ebcdd36d9b817f"
       },
       {
         "kind": "apk",
         "shortLabel": "للهاتف (APK)",
-        "label": "تحميل للهاتف — أندرويد (APK)",
+        "label": "تحميل للهاتف — أندرويد (APK v4.0.0)",
         "fileName": "mohamed-ayman-reels-studio.apk",
-        "fileSize": "1.1 MB",
+        "fileSize": "1.3 MB",
         "url": "/downloads/mohamed-ayman-reels-studio.apk",
-        "sha256": "55e09399f9d9b433383ca5712903060e6bb780c0d6225b2dcec5f0c836b7a19b"
+        "sha256": "ed161c55e234918384bca7cfb838a35e87b08177d7305fdfe9b6803fa1a8bcdd"
       },
       {
         "kind": "webapp",
         "shortLabel": "نسخة الويب",
-        "label": "تشغيل نسخة الويب المباشرة (HTML)",
+        "label": "تشغيل نسخة الويب المباشرة (HTML v4.0.0)",
         "fileName": "reels-studio-standalone.html",
-        "fileSize": "433.7 KB",
+        "fileSize": "875.2 KB",
         "url": "/downloads/reels-studio-standalone.html?inline=1",
-        "sha256": "247415d3a3814c632ae7f49e9ce2d6e201541dc613126887e2b3376e944beae5"
+        "sha256": "85642e462a274c63095fa90d2227e692bbb75ed505b9dc5b4780cfe5cab55e8f"
       }
     ],
     "changelog": [
-      "v2.2.0 — توحيد نسخ الكمبيوتر والأندرويد والويب وتحسين الكابشن العربي المتزامن.",
-      "v2.1.0 — إضافة عزل الخلفية التلقائي وقص السكتات بضغطة واحدة.",
-      "v2.0.0 — إطلاق محرك تصدير الريلز العمودي 9:16 بدقة عالية."
+      "v4.0.0 — تحديث رئيسي لجميع المنصات مع تحسينات الكابشن وعزل الخلفية.",
+      "v3.0.0 — تطوير واجهة المونتاج وتسريع التصدير.",
+      "v2.2.0 — توحيد نسخ الكمبيوتر والأندرويد والويب."
     ]
   },
   {
     "id": "qirtas-pdf",
     "githubRepo": "mohamedaymanpro3-create/qirtas-pdf",
-    "preferStaticVersion": true,
     "name": "قِرْطَاس PDF — قارئ ومحرر PDF العربي",
     "monogram": "ق",
     "image": "/images/qirtas-pdf-cover.jpg",
     "category": "desktop",
     "platforms": ["desktop", "apk", "webapp"],
     "categoryLabel": "كمبيوتر • هاتف • ويب",
-    "version": "v2.6.4",
+    "version": "v2.6.6",
     "platform": "Windows • Android • Web (PWA)",
-    "summary": "تطبيق عربي مجاني لقراءة وكتابة وتحرير وتحويل ملفات PDF مع سبورة تفاعلية، ماسح ضوئي، وذكاء اصطناعي محلي.",
-    "description": "قِرْطَاس PDF هو رفيقك المتكامل للكتب والمستندات على الكمبيوتر والهاتف والويب: يدعم الفتح المباشر من مستكشف الملفات، 6 وضعيات قراءة مريحة للعين، سبورة كاملة للشرح، مفضلات وحفظ دائم للجلسات والتسجيلات، وماسح ضوئي ذكي يعمل بدون إنترنت.",
-    "downloadUrl": "/downloads/Qirtas-PDF-Setup-2.6.3.exe",
+    "summary": "تطبيق عربي مجاني لقراءة وكتابة وتحرير وتحويل ملفات PDF مع استوديو التسجيل المستمر، العزل الحقيقي، الماسح الضوئي، والذكاء الاصطناعي.",
+    "description": "قِرْطَاس PDF هو رفيقك المتكامل للكتب والمستندات على الكمبيوتر والهاتف والويب: يدعم الفتح المباشر من مستكشف الملفات، استوديو الفيديو والكاميرا للتسجيل المستمر، 6 وضعيات قراءة مريحة للعين، سبورة كاملة للشرح، وماسح ضوئي ذكي يعمل بدون إنترنت.",
+    "downloadUrl": "/downloads/Qirtas-PDF-Setup-2.6.6.exe",
     "hostLabel": "مباشر على تقنية",
-    "fileSize": "160.2 MB / APK / Web",
-    "sha256": "bef94abe02970626b9ab3ec1432ec881efd0fe7fbf308a0f6e3f4489c4cbeada",
-    "updatedAt": "2026-12-29",
+    "fileSize": "166.1 MB / APK / Web",
+    "sha256": "85ed00e2d13ed59dd933a40877d34c34291d15ba955d1c47f650da2ea9e815b8",
+    "updatedAt": "2026-12-30",
     "featured": true,
     "verified": true,
     "downloads": [
       {
         "kind": "desktop",
         "shortLabel": "للكمبيوتر (تثبيت)",
-        "label": "تحميل للكمبيوتر — نسخة التثبيت (Setup EXE v2.6.3)",
-        "fileName": "Qirtas-PDF-Setup-2.6.3.exe",
-        "fileSize": "160.2 MB",
-        "url": "/downloads/Qirtas-PDF-Setup-2.6.3.exe",
-        "sha256": "bef94abe02970626b9ab3ec1432ec881efd0fe7fbf308a0f6e3f4489c4cbeada"
+        "label": "تحميل للكمبيوتر — نسخة التثبيت (Setup EXE v2.6.6)",
+        "fileName": "Qirtas-PDF-Setup-2.6.6.exe",
+        "fileSize": "166.1 MB",
+        "url": "/downloads/Qirtas-PDF-Setup-2.6.6.exe",
+        "sha256": "85ed00e2d13ed59dd933a40877d34c34291d15ba955d1c47f650da2ea9e815b8"
       },
       {
         "kind": "desktop",
         "shortLabel": "للكمبيوتر (محمول)",
-        "label": "تحميل للكمبيوتر — نسخة محمولة (Portable EXE v2.6.3)",
-        "fileName": "Qirtas-PDF-Portable-2.6.3.exe",
-        "fileSize": "133.0 MB",
-        "url": "/downloads/Qirtas-PDF-Portable-2.6.3.exe",
-        "sha256": "9fb5eb633cced8e7475d38170189264b4f46d6c828ad6a4ca4dce539ae886e04"
+        "label": "تحميل للكمبيوتر — نسخة محمولة (Portable EXE v2.6.6)",
+        "fileName": "Qirtas-PDF-Portable-2.6.6.exe",
+        "fileSize": "136.5 MB",
+        "url": "/downloads/Qirtas-PDF-Portable-2.6.6.exe",
+        "sha256": "9f7f02e1beee18311b53f9a76b1208cf17dad8838ade9d75d2a024036401e843"
       },
       {
         "kind": "apk",
@@ -122,9 +121,97 @@
       }
     ],
     "changelog": [
-      "v2.6.4 (Android) — تحديث نسخة الأندرويد المباشرة APK.",
-      "v2.6.3 (Windows) — إصلاح فتح ملفات PDF مباشرة من مستكشف Windows.",
-      "v2.6.1 — حفظ دائم للكتب والمفضلات والجلسات والتسجيلات."
+      "v2.6.6 — إصلاح قوائم الهاتف + استوديو التسجيل المستمر والعزل الحقيقي.",
+      "v2.6.5 — استوديو الفيديو والكاميرا + تثبيت حجم القلم + تحسين شريط الهاتف.",
+      "v2.6.4 (Android) — تحديث نسخة الأندرويد المباشرة APK."
+    ]
+  },
+  {
+    "id": "mizan-app",
+    "name": "مِيزان (Mizan)",
+    "monogram": "م",
+    "image": "/images/mizan-cover.jpg",
+    "category": "desktop",
+    "platforms": ["desktop", "apk"],
+    "categoryLabel": "كمبيوتر • هاتف",
+    "version": "v2.0.0",
+    "platform": "Windows x64 • Android",
+    "summary": "تطبيق مِيزان لإدارة مواقيت الصلاة، الأذكار والأدعية، مؤقت التركيز بومودورو، ومخطط المهام اليومية — الآن للكمبيوتر والهاتف.",
+    "description": "تطبيق مِيزان المتكامل للتوازن الروحي والإنتاجية: مواقيت الصلاة الدقيقة حسب مدينتك، أذكار الصباح والمساء والنوم بعداد تفاعلي، مؤقت تركيز بومودورو، ومخطط المهام اليومية مع حفظ تلقائي على جهازك.",
+    "downloadUrl": "/downloads/Mizan-Desktop-v2.0.exe",
+    "hostLabel": "مباشر على تقنية",
+    "fileSize": "5.7 MB / 2.7 MB",
+    "sha256": "96e50a28e466756e58a09dace9a5b3f82dab51069653ec767bdcfa048fbc9f7d",
+    "updatedAt": "2026-12-30",
+    "featured": true,
+    "verified": true,
+    "downloads": [
+      {
+        "kind": "desktop",
+        "shortLabel": "للكمبيوتر (EXE)",
+        "label": "تحميل للكمبيوتر — Windows x64 (Mizan-Desktop-v2.0.exe)",
+        "fileName": "Mizan-Desktop-v2.0.exe",
+        "fileSize": "5.7 MB",
+        "url": "/downloads/Mizan-Desktop-v2.0.exe",
+        "sha256": "96e50a28e466756e58a09dace9a5b3f82dab51069653ec767bdcfa048fbc9f7d"
+      },
+      {
+        "kind": "apk",
+        "shortLabel": "للهاتف (APK)",
+        "label": "تحميل للهاتف — أندرويد (Mizan-v1.2.apk)",
+        "fileName": "Mizan-v1.2.apk",
+        "fileSize": "2.7 MB",
+        "url": "/downloads/Mizan-v1.2.apk",
+        "sha256": "decd8e7810e0809ed31ab36f6b2e554bd07b1dec827c987e991386f99d16399a"
+      }
+    ],
+    "changelog": [
+      "v2.0.0 — إطلاق نسخة الكمبيوتر الكاملة (Windows EXE) بواجهة داكنة فخمة مع المواقيت والأذكار وبومودورو.",
+      "v1.2.0 — تحديث واجهة الأندرويد وتحسين الأداء العام."
+    ]
+  },
+  {
+    "id": "fajr-alarm",
+    "name": "منبه الفجر (Fajr Alarm)",
+    "monogram": "ف",
+    "image": "/images/fajr-alarm-cover.jpg",
+    "category": "desktop",
+    "platforms": ["desktop", "apk"],
+    "categoryLabel": "كمبيوتر • هاتف",
+    "version": "v2.0.0",
+    "platform": "Windows x64 • Android",
+    "summary": "تطبيق منبه الفجر الذكي للاستيقاظ لصلاة الفجر بدقة وموثوقية عالية مع تحدي الاستيقاظ وأذكار الفجر — الآن للكمبيوتر والهاتف.",
+    "description": "تطبيق منبه الفجر المطور من أ/ محمد أيمن: يحسب وقت الفجر والشروق بدقة لمدينتك، يدعم التنبيه قبل الأذان بـ 10/15/30 دقيقة للسحور والتهجد، وتحدي استيقاظ ذكي لإيقاف المنبه، متاح للكمبيوتر والهاتف.",
+    "downloadUrl": "/downloads/FajrAlarm-Desktop-v2.0.exe",
+    "hostLabel": "مباشر على تقنية",
+    "fileSize": "5.7 MB / 4.9 MB",
+    "sha256": "b80586623438dbeb587a21ebb1adad230d3b8ba385174ac35a1ca651203597ed",
+    "updatedAt": "2026-12-30",
+    "featured": true,
+    "verified": true,
+    "downloads": [
+      {
+        "kind": "desktop",
+        "shortLabel": "للكمبيوتر (EXE)",
+        "label": "تحميل للكمبيوتر — Windows x64 (FajrAlarm-Desktop-v2.0.exe)",
+        "fileName": "FajrAlarm-Desktop-v2.0.exe",
+        "fileSize": "5.7 MB",
+        "url": "/downloads/FajrAlarm-Desktop-v2.0.exe",
+        "sha256": "b80586623438dbeb587a21ebb1adad230d3b8ba385174ac35a1ca651203597ed"
+      },
+      {
+        "kind": "apk",
+        "shortLabel": "للهاتف (APK)",
+        "label": "تحميل للهاتف — أندرويد (FajrAlarm.apk)",
+        "fileName": "FajrAlarm.apk",
+        "fileSize": "4.9 MB",
+        "url": "/downloads/FajrAlarm.apk",
+        "sha256": "bbbe29094d23cecc98e86accd7a8f6efb13f6c23dd1612a67a4922b73a2e0ff4"
+      }
+    ],
+    "changelog": [
+      "v2.0.0 — إطلاق نسخة الكمبيوتر المطورة (Windows EXE) مع تحدي الاستيقاظ وأذكار الفجر.",
+      "v1.0.0 — حفظ ورفع تطبيق منبه الفجر APK."
     ]
   },
   {
@@ -211,75 +298,6 @@
     ],
     "changelog": [
       "v1.0.0 — حفظ ورفع نسختي الكمبيوتر (EXE) والأندرويد (APK) بشكل دائم على منصة تقنية."
-    ]
-  },
-  {
-    "id": "fajr-alarm",
-    "name": "منبه الفجر (Fajr Alarm)",
-    "monogram": "ف",
-    "image": "/images/fajr-alarm-cover.jpg",
-    "category": "apk",
-    "platforms": ["apk"],
-    "categoryLabel": "للهاتف (Android)",
-    "version": "v1.0.0",
-    "platform": "Android",
-    "summary": "تطبيق منبه الفجر الذكي للاستيقاظ لصلاة الفجر بدقة وموثوقية عالية بدون تعقيد أو إعلانات.",
-    "description": "تطبيق منبه الفجر من تطوير أ/ محمد أيمن، مصمم بواجهة عربية مريحة للتنبيه الدقيق لصلاة الفجر والصلوات اليومية على أجهزة أندرويد.",
-    "downloadUrl": "/downloads/FajrAlarm.apk",
-    "hostLabel": "مباشر على تقنية",
-    "fileSize": "4.9 MB",
-    "sha256": "bbbe29094d23cecc98e86accd7a8f6efb13f6c23dd1612a67a4922b73a2e0ff4",
-    "updatedAt": "2026-12-29",
-    "featured": false,
-    "verified": true,
-    "downloads": [
-      {
-        "kind": "apk",
-        "shortLabel": "للهاتف (APK)",
-        "label": "تحميل للهاتف — أندرويد (FajrAlarm.apk)",
-        "fileName": "FajrAlarm.apk",
-        "fileSize": "4.9 MB",
-        "url": "/downloads/FajrAlarm.apk",
-        "sha256": "bbbe29094d23cecc98e86accd7a8f6efb13f6c23dd1612a67a4922b73a2e0ff4"
-      }
-    ],
-    "changelog": [
-      "v1.0.0 — حفظ ورفع تطبيق منبه الفجر APK بشكل دائم على منصة تقنية."
-    ]
-  },
-  {
-    "id": "mizan-android",
-    "name": "مِيزان (Mizan)",
-    "monogram": "م",
-    "image": "/images/mizan-cover.jpg",
-    "category": "apk",
-    "platforms": ["apk"],
-    "categoryLabel": "للهاتف (Android)",
-    "version": "v1.2.0",
-    "platform": "Android 9.0+",
-    "summary": "تطبيق مِيزان بواجهة عربية عصرية لمتابعة وتنظيم مهامك وتوازنك اليومي بسهولة تامة على أندرويد.",
-    "description": "النسخة الرسمية v1.2 من تطبيق مِيزان (Mizan) لأجهزة أندرويد بتجربة استخدام سلسة وواجهة عربية متكاملة.",
-    "downloadUrl": "/downloads/Mizan-v1.2.apk",
-    "hostLabel": "مباشر على تقنية",
-    "fileSize": "2.7 MB",
-    "sha256": "decd8e7810e0809ed31ab36f6b2e554bd07b1dec827c987e991386f99d16399a",
-    "updatedAt": "2026-12-29",
-    "featured": false,
-    "verified": true,
-    "downloads": [
-      {
-        "kind": "apk",
-        "shortLabel": "للهاتف (APK)",
-        "label": "تحميل للهاتف — أندرويد (Mizan v1.2 APK)",
-        "fileName": "Mizan-v1.2.apk",
-        "fileSize": "2.7 MB",
-        "url": "/downloads/Mizan-v1.2.apk",
-        "sha256": "decd8e7810e0809ed31ab36f6b2e554bd07b1dec827c987e991386f99d16399a"
-      }
-    ],
-    "changelog": [
-      "v1.2.0 — تحديث رئيسي للواجهة وتحسين الأداء العام على أندرويد.",
-      "v1.1.1 — تحسين استقرار التطبيق وسرعة الاستجابة."
     ]
   }
 ]
